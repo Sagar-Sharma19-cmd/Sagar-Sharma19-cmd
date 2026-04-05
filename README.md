@@ -1,9 +1,8 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=header&animation=fadeIn" width="100%"/>
+
 <div align="center">
 
-<!-- Typing animation header -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Sagar+%F0%9F%91%8B;AI%2FML+Developer+%7C+Java+Backend+Dev;Building+the+future+with+AI+%2B+Code;Spring+Boot+%7C+Deep+Learning+%7C+Full+Stack)](https://git.io/typing-svg)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=header&animation=fadeIn" width="100%"/>
 
 </div>
 
@@ -31,14 +30,11 @@ currently: Exploring LLMs, RAG pipelines & Spring Boot microservices
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-[![EduTwin-AI](https://github-readme-stats.vercel.app/api/pin/?username=Sagar-Sharma19-cmd&repo=EduTwin-AI&theme=tokyonight&border_color=6C63FF)](https://github.com/Sagar-Sharma19-cmd/EduTwin-AI)
-[![Sarathi](https://github-readme-stats.vercel.app/api/pin/?username=Sagar-Sharma19-cmd&repo=Sarathi&theme=tokyonight&border_color=6C63FF)](https://github.com/Sagar-Sharma19-cmd/Sarathi)
-
-[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=Sagar-Sharma19-cmd&repo=sagar-sharma-Portfolio.dev&theme=tokyonight&border_color=6C63FF)](https://github.com/Sagar-Sharma19-cmd/sagar-sharma-Portfolio.dev)
-
-</div>
+| Project | Description | Tech | Links |
+|---------|-------------|------|-------|
+| 🤖 **EduTwin-AI** | AI-powered Student Digital Twin Platform | Python · Jupyter · ML | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sagar-Sharma19-cmd/EduTwin-AI) |
+| 🧭 **Sarathi** | Smart conversational assistant web app | JavaScript · HTML · CSS | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sagar-Sharma19-cmd/Sarathi) |
+| 🌐 **Portfolio** | Personal dev portfolio showcasing projects & skills | JavaScript · Vercel | [![Live](https://img.shields.io/badge/Live-6C63FF?style=flat-square&logo=vercel&logoColor=white)](https://sagar-sharma.vercel.app) [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sagar-Sharma19-cmd/sagar-sharma-Portfolio.dev) |
 
 ---
 
@@ -117,8 +113,8 @@ currently: Exploring LLMs, RAG pipelines & Spring Boot microservices
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://sagar-sharma.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sagar-Sharma19-cmd)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-sharma-1921-/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.sagarsharma19@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sagar-sharma)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](contact.sagarsharma19@gmail.com)
 
 </div>
 
@@ -128,8 +124,8 @@ currently: Exploring LLMs, RAG pipelines & Spring Boot microservices
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sagar-Sharma19-cmd&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer&animation=fadeIn" width="100%"/>
-
 **"Code is not just instructions for computers — it's a craft."**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer&animation=fadeIn" width="100%"/>
