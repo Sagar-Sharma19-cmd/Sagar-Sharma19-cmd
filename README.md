@@ -72,16 +72,17 @@ currently: Exploring LLMs, RAG pipelines & Spring Boot microservices
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ---
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sagar-Sharma19-cmd&show_icons=true&theme=tokyonight&border_color=6C63FF&hide_border=false&rank_icon=github&include_all_commits=true&count_private=true" height="180"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagar-Sharma19-cmd&layout=compact&theme=tokyonight&border_color=6C63FF&langs_count=8" height="180"/>
+![Contributions](https://img.shields.io/badge/Total_Contributions-33-6C63FF?style=for-the-badge&logo=github)
+![Repos](https://img.shields.io/badge/Public_Repos-6-6C63FF?style=for-the-badge&logo=github)
+![Followers](https://img.shields.io/badge/Followers-0-6C63FF?style=for-the-badge&logo=github)
+![Location](https://img.shields.io/badge/Based_In-Bangalore-6C63FF?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
+
 
 <div align="center">
 
@@ -113,7 +114,7 @@ currently: Exploring LLMs, RAG pipelines & Spring Boot microservices
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://sagar-sharma.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sagar-Sharma19-cmd)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sagar-sharma)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-sharma-1921-/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](contact.sagarsharma19@gmail.com)
 
 </div>
